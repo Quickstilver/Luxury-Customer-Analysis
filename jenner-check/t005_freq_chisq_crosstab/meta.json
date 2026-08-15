@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_freq_chisq_crosstab",
+  "source_file": "BI_LUXURY/prog (1).sas",
+  "source_blob_sha": "f32522fd4258b065fbe5e4f53ee1133603160286",
+  "source_commit": "a49c94c8e212213cafee51e1833ad688308810db",
+  "notes": "Lines 224-242 of prog (1).sas: the author's cluster-profiling pattern -- plain crosstab of a demographic (d7, gender) against cluster, then expected-counts + chi-square, then a binarized cluster1-vs-rest re-run of the same test. autoexec.sas rebuilds lux -> lux_adj_2 (cluster assignment merged onto items) from the same 24-row sample as t001-t004, stopping short of the fake-cluster duplication this bundle does not need. TABLE statements and options unchanged."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T07:10:00Z",
+  "_captured_run_id": "r_c74b1fea6bac4bbaad30c2bcd499dea7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lux_adj_app (48 rows, 48 columns).",
+    "NOTE: ODS OUTPUT: TTESTS -> cl_ttest_1",
+    "NOTE: ODS OUTPUT: TTESTS -> cl_ttest_2",
+    "NOTE: Wrote ttest_all (2 rows, 6 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

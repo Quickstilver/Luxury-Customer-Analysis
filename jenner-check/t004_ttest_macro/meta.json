@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ttest_macro",
+  "source_file": "BI_LUXURY/prog (1).sas",
+  "source_blob_sha": "f32522fd4258b065fbe5e4f53ee1133603160286",
+  "source_commit": "a49c94c8e212213cafee51e1833ad688308810db",
+  "notes": "Lines 134-157 of prog (1).sas: the author's %do_k_cluster macro (each real cluster vs. a duplicated 'fake cluster 5' baseline, PROC TTEST with ODS OUTPUT capturing Satterthwaite t-values/p-values, merged into a profile table). autoexec.sas rebuilds lux -> ... -> lux_adj_app from the same 24-row sample as t001-t003. Loop trimmed to 2 of the author's 4 clusters and VAR list trimmed from new: (19 items) to new11 to fit the hosted API's execution window -- see run log notes filed upstream: PROC TTEST costs several seconds of fixed overhead per VAR variable even on tiny data, so the author's full var new: could not run in one call. Macro body and ODS OUTPUT renames unchanged."
+}

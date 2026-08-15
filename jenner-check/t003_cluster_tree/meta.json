@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_cluster_tree",
+  "source_file": "BI_LUXURY/prog (1).sas",
+  "source_blob_sha": "f32522fd4258b065fbe5e4f53ee1133603160286",
+  "source_commit": "a49c94c8e212213cafee51e1833ad688308810db",
+  "notes": "Lines 93-112 of prog (1).sas: PROC CLUSTER (Ward's method) on the PCA coordinates, PROC TREE run twice (dendrogram print, then cut to the author's chosen nclusters=4), and the PROC FREQ that tallies cluster membership. autoexec.sas reconstructs the same lux -> lux_adj -> lux_adj_1 -> coord_adj chain used in t001/t002 from the bundled sample so PROC CLUSTER sees the same prin1-prin10 shape id'd by d1; clustering method and cluster count unchanged."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T06:40:00Z",
+  "_captured_run_id": "r_58c3eccff96340d9be2638d24f3bc505",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lux (24 rows, 24 columns).",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC CORR data=lux"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

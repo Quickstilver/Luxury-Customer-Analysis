@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-15T07:15:00Z",
+  "_captured_run_id": "r_e3ff52236c9348ef8449eedda20615ea",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lux_adj_2 (24 rows, 48 columns).",
+    "NOTE: Wrote lux_adj_3 (24 rows, 49 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

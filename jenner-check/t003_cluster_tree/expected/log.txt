@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA lux
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote lux (24 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lux_adj
+
+
+NOTE: Read 24 rows from lux.
+NOTE: Wrote lux_adj (24 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lux_adj_1
+
+
+NOTE: Read 24 rows from lux_adj.
+NOTE: Wrote lux_adj_1 (24 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=lux_adj_1
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Wrote coord_adj (24 rows, 65 columns).
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC CLUSTER data=coord_adj method=Ward
+
+NOTE: Using native Rust for hierarchical clustering
+NOTE: ODS plot written: cluster_dendrogram.spec.json
+NOTE: PROC CLUSTER ODS Graphics generated.
+NOTE: PROC CLUSTER: 24 observations, 10 variables clustered using Ward method
+NOTE: PROC TREE data=tree_adj
+
+NOTE: PROC TREE dendrogram SVG generated.
+NOTE: PROC TREE: Processed tree using Python/scipy
+NOTE: PROC TREE data=tree_adj
+
+NOTE: PROC TREE: Extracted 4 clusters using Python/scipy
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
