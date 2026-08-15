@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T06:45:00Z",
+  "_captured_run_id": "r_1f2f77b9e85e45ad80e050eb72d8149d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote coord (24 rows, 46 columns).",
+    "NOTE: PROC PRINCOMP completed.",
+    "NOTE: Wrote coord_adj (24 rows, 65 columns).",
+    "NOTE:   Livello di Interesse    0.076641   -0.146413    0.572729    0.041413    0.051970   -0.065748   -0.240502   -0.112548   -0.072299    0.332277    0.108613   -0.055336    0.316920    0.341276   -0.232140    0.168461    0.322495    0.057295   -0.168726"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

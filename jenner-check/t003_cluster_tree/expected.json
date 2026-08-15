@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-15T06:50:00Z",
+  "_captured_run_id": "r_6fcdf6a7cd834f95a1502cc713e14ae4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CLUSTER: 24 observations, 10 variables clustered using Ward method",
+    "NOTE: PROC TREE: Extracted 4 clusters using Python/scipy",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

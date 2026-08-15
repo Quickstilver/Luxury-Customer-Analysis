@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_princomp_normalize",
+  "source_file": "BI_LUXURY/prog (1).sas",
+  "source_blob_sha": "f32522fd4258b065fbe5e4f53ee1133603160286",
+  "source_commit": "a49c94c8e212213cafee51e1833ad688308810db",
+  "notes": "Lines 34-43 and 50-89 of prog (1).sas: the min-max normalization DATA step (avgi/mini/maxi + the array-driven new11-new29 rescale with the author's original Italian variable labels) and the two PROC PRINCOMP calls that feed the clustering stage. libname-qualified references swapped for the same bundled 24-row sample as t001; array logic, labels, and PROC options unchanged."
+}

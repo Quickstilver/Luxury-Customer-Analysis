@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_means_corr",
+  "source_file": "BI_LUXURY/prog (1).sas",
+  "source_blob_sha": "f32522fd4258b065fbe5e4f53ee1133603160286",
+  "source_commit": "a49c94c8e212213cafee51e1833ad688308810db",
+  "notes": "Lines 20-31 of prog (1).sas: the pre/post-cleaning PROC FREQ, PROC MEANS, and PROC CORR(d11-d29) that open the author's clustering pipeline. libname-qualified c.Luxury/c.lux swapped for a 24-row inline sample drawn from the repo's own BI_LUXURY/lux (1).sas7bdat (real respondent d1 ids, d7-d10 demographics, d11-d29 Likert survey items); PROC logic and options unchanged."
+}
